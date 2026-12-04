@@ -428,6 +428,9 @@ button:focus-visible{outline:5px solid var(--pink);outline-offset:6px;border-rad
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
+<!-- GoatCounter play counter (works only online; does nothing offline) -->
+<script data-goatcounter="https://eslclubhousefun.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>function gcEvt(n){try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:n,title:n,event:true});}}catch(e){}}</script>
 </head>
 <body>
 <div class="scene" aria-hidden="true">
@@ -1191,7 +1194,7 @@ function roundWrong(el){
 }
 
 /* ---------- start / rounds ---------- */
-function startActivity(g){
+function startActivity(g){ gcEvt("a_e · Set " + (setIdx+1) + " - " + (GAMES[g] && GAMES[g].title));
   gameIdx = g;
   if(g === 0){ startGame(); return; }
   clearTimers(); clearFlyers(); stopConfetti();
